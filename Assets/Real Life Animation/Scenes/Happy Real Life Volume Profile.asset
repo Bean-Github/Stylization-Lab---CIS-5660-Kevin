@@ -21,10 +21,10 @@ MonoBehaviour:
     m_Value: 0.06
   intensity:
     m_OverrideState: 1
-    m_Value: 1.48
+    m_Value: 1.6
   scatter:
     m_OverrideState: 1
-    m_Value: 0.063
+    m_Value: 0
   clamp:
     m_OverrideState: 0
     m_Value: 65472
@@ -188,10 +188,10 @@ MonoBehaviour:
     m_Value: 1.5
   streaksIntensity:
     m_OverrideState: 1
-    m_Value: 3.96
+    m_Value: 0.89
   streaksLength:
     m_OverrideState: 1
-    m_Value: 0.391
+    m_Value: 0.167
   streaksOrientation:
     m_OverrideState: 0
     m_Value: 0

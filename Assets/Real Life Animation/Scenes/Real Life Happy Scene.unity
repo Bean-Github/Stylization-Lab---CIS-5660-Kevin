@@ -473,8 +473,8 @@ Transform:
   m_GameObject: {fileID: 252413454}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.56, y: -0.22, z: 1.45}
-  m_LocalScale: {x: 1.8414012, y: 1.8414012, z: 1.8414012}
+  m_LocalPosition: {x: 0.512, y: -0.22, z: 1.45}
+  m_LocalScale: {x: 1.7162049, y: 1.7162049, z: 1.7162049}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2386,6 +2386,66 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1573706815}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1697862401
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1697862403}
+  - component: {fileID: 1697862402}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1697862402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697862401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DecalProjector
+  m_Material: {fileID: 2100000, guid: 7fa9c224501918e49bd7f66e16cd83af, type: 2}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
+  m_RenderingLayerMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ScaleMode: 0
+  m_Offset: {x: 0, y: 0, z: 1.095}
+  m_Size: {x: 2.3, y: 1.94, z: 2.19}
+  m_FadeFactor: 1
+  version: 1
+  m_DecalLayerMask: 1
+--- !u!4 &1697862403
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697862401}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.8660253, y: -0, z: -0, w: 0.5000001}
+  m_LocalPosition: {x: 0.79, y: -0.118, z: 1.256}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 120, y: 0, z: 0}
 --- !u!1 &1878282394
 GameObject:
   m_ObjectHideFlags: 0
@@ -2469,13 +2529,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1878282394}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0075658034, y: 0.052909352, z: 0.011423648, w: 0.99850535}
-  m_LocalPosition: {x: -1.0665, y: -1.7398, z: 0.9795}
-  m_LocalScale: {x: 0.14738642, y: 1, z: 0.66305315}
+  m_LocalRotation: {x: 0.030023716, y: 0.012505883, z: 0.094690286, w: 0.9949753}
+  m_LocalPosition: {x: -0.9811, y: -1.9576, z: 1.5013}
+  m_LocalScale: {x: 0.14803158, y: 1, z: 0.327297}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: -0.935, y: 6.056, z: 1.261}
+  m_LocalEulerAnglesHint: {x: 3.289, y: 1.755, z: 10.923}
 --- !u!1 &1922662351
 GameObject:
   m_ObjectHideFlags: 0
@@ -2890,3 +2950,4 @@ SceneRoots:
   - {fileID: 802841848}
   - {fileID: 1878282397}
   - {fileID: 252413458}
+  - {fileID: 1697862403}
