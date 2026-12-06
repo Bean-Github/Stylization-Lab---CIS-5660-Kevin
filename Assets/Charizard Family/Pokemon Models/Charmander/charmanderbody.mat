@@ -149,15 +149,15 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _Backlit_Color: {r: 0.7981132, g: 0.814374, b: 1, a: 0}
-    - _Backlit_Threshold: {r: 0.88, g: 0.96, b: 0, a: 0}
+    - _Backlit_Color: {r: 0.38679248, g: 0.148126, b: 0.093049124, a: 1}
+    - _Backlit_Threshold: {r: 0.18, g: 0.49, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Highlight: {r: 0.9622642, g: 0.36612308, b: 0.15886435, a: 1}
     - _Ignore_Tex_Color: {r: 0.937255, g: 0.8588236, b: 0.46666664, a: 1}
-    - _Midtone: {r: 0.41568628, g: 0.18431373, b: 0.12941177, a: 1}
-    - _Shadow: {r: 0.41509432, g: 0.1851516, b: 0.13118546, a: 1}
+    - _Midtone: {r: 0.5943396, g: 0.2600703, b: 0.18222678, a: 1}
+    - _Shadow: {r: 0.5566038, g: 0.27376693, b: 0.20216268, a: 1}
     - _Shadow_Scale: {r: 3, g: 3, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _Thresholds: {r: 0.01, g: 0.25, b: 0, a: 0}
