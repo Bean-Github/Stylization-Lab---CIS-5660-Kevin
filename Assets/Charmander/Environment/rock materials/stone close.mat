@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-1511677962293259623
+--- !u!114 &-7766232829227396087
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
   version: 10
 --- !u!21 &2100000
 Material:
@@ -20,12 +20,13 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: desertfloor charmander
-  m_Shader: {fileID: -6465566751694194690, guid: f46377f35ec6f7745b7269b613fb3c74, type: 3}
+  m_Name: stone close
+  m_Shader: {fileID: -6465566751694194690, guid: 71a17a9624100bf4d805c3897e41af20, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _FORWARD_PLUS
+  - _MAIN_LIGHT_SHADOWS_CASCADE
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -122,27 +123,19 @@ Material:
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
     - _FORWARD_PLUS: 1
-    - _Far_Pos: 10.52
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _Grain_Scale: 100000
-    - _Grain_Strength: 0.88
     - _MAIN_LIGHT: 1
     - _MAIN_LIGHT_CALCULATE_SHADOWS: 0
     - _Metallic: 0
-    - _Mid_Pos: 4.9
-    - _Near_Pos: -1.52
-    - _Noise_Scale: 6.3
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _SHADOWS_SOFT: 0
-    - _Shadow_Alpha: 0
     - _Shadow_Smoothness: 1
-    - _Shadow_Step_Size: 0.36
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
@@ -150,31 +143,23 @@ Material:
     - _SrcBlendAlpha: 1
     - _Surface: 0
     - _UseFog: 0
-    - _Use_Tex_Threshold: 3.47
+    - _Use_Shadows: 0
+    - _Use_Tex_Threshold: 5.82
     - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
+    - _Backlit_Color: {r: 0.16037738, g: 0.07909527, b: 0.03706836, a: 1}
+    - _Backlit_Threshold: {r: 0.15, g: 0.96, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Base_Color: {r: 0.7075472, g: 0.30174807, b: 0.1768868, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color_Far: {r: 1, g: 0.81644595, b: 0.7311321, a: 0}
-    - _Color_Mid: {r: 0.9339623, g: 0.6552899, b: 0.5594963, a: 0}
-    - _Color_Near: {r: 0.8584906, g: 0.81394625, b: 0.852308, a: 0}
-    - _Color_Near_Mid: {r: 0.6132076, g: 0.28635636, b: 0.5791014, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Highlight: {r: 1, g: 0.9693355, b: 0.54905653, a: 0}
+    - _Highlight: {r: 0.6792453, g: 0.40102613, b: 0.29156286, a: 1}
     - _Ignore_Tex_Color: {r: 0.937255, g: 0.8588236, b: 0.46666664, a: 1}
-    - _Midtone: {r: 0.7584905, g: 0.7584905, b: 0.7584905, a: 0}
-    - _Noise_COlor: {r: 0.7735849, g: 0.49991098, b: 0.58819294, a: 1}
-    - _Noise_Color: {r: 0.89036906, g: 0.7989943, b: 0.8962264, a: 1}
-    - _Shadow: {r: 0.5622641, g: 0.5622641, b: 0.5622641, a: 0}
-    - _Shadow_Color: {r: 0, g: 0, b: 0, a: 0}
-    - _Shadow_Edge_Color: {r: 0.3301887, g: 0.19203229, b: 0.13861695, a: 0}
-    - _Shadow_Highlight_Color: {r: 0, g: 0, b: 0, a: 0}
-    - _Shadow_Remap: {r: -1, g: 1, b: 0, a: 0}
+    - _Midtone: {r: 0.3679245, g: 0.18135902, b: 0.1509879, a: 1}
+    - _Shadow: {r: 0.23584908, g: 0.110935785, b: 0.06786223, a: 1}
     - _Shadow_Scale: {r: 3, g: 3, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Thresholds: {r: 0.09, g: 0.72, b: 0, a: 0}
-    - _Vector2: {r: 0, g: 0, b: 0, a: 0}
+    - _Thresholds: {r: 0.23, g: 0.84, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

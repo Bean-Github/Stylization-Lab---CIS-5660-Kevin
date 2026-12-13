@@ -10442,7 +10442,7 @@ Transform:
   m_GameObject: {fileID: 337692586}
   serializedVersion: 2
   m_LocalRotation: {x: 0.003131738, y: -0.7071001, z: 0.7070996, w: -0.0031315526}
-  m_LocalPosition: {x: -0.41, y: 2.81, z: 2.38}
+  m_LocalPosition: {x: -0.47, y: 3.2, z: 2.38}
   m_LocalScale: {x: 0.07535763, y: 0.0802257, z: 0.08630371}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17916,8 +17916,8 @@ ParticleSystem:
     startSize:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 0.36
-      minScalar: 0.26
+      scalar: 0.39
+      minScalar: 0.33
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -22403,7 +22403,7 @@ Transform:
   m_GameObject: {fileID: 778862889}
   serializedVersion: 2
   m_LocalRotation: {x: -0.48728433, y: -0.51240045, z: 0.5124002, w: 0.48728418}
-  m_LocalPosition: {x: -1.83, y: -0.21, z: 6.97}
+  m_LocalPosition: {x: -2.39, y: 0.06, z: 6.97}
   m_LocalScale: {x: 0.24370484, y: 0.19502333, z: 0.25083512}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -35226,6 +35226,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1420283205}
+  - component: {fileID: 1420283206}
   m_Layer: 0
   m_Name: Charmander
   m_TagString: Untagged
@@ -35251,6 +35252,28 @@ Transform:
   - {fileID: 1197472832}
   m_Father: {fileID: 1952185700}
   m_LocalEulerAnglesHint: {x: 0, y: 123.866, z: 0}
+--- !u!95 &1420283206
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1420283204}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 4898e5992fb58b340a0ac3a6083f214b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1425540408
 GameObject:
   m_ObjectHideFlags: 0

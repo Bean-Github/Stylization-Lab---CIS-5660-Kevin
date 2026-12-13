@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-7766232829227396087
+--- !u!114 &-5358250937390442176
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -20,8 +20,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: stone close
-  m_Shader: {fileID: -6465566751694194690, guid: 71a17a9624100bf4d805c3897e41af20, type: 3}
+  m_Name: charmanderbelly
+  m_Shader: {fileID: -6465566751694194690, guid: 42d6657e8ab26c84fb58644589dce08f, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
@@ -144,22 +144,22 @@ Material:
     - _Surface: 0
     - _UseFog: 0
     - _Use_Shadows: 0
-    - _Use_Tex_Threshold: 5.82
+    - _Use_Tex_Threshold: 2.59
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _Backlit_Color: {r: 0.16037738, g: 0.07909527, b: 0.03706836, a: 1}
-    - _Backlit_Threshold: {r: 0.15, g: 0.96, b: 0, a: 0}
+    - _Backlit_Color: {r: 0.1792453, g: 0.09294276, b: 0.048193306, a: 1}
+    - _Backlit_Threshold: {r: 0.11, g: 1.22, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Highlight: {r: 0.6792453, g: 0.40102613, b: 0.29156286, a: 1}
+    - _Highlight: {r: 0.9339623, g: 0.7440536, b: 0.22467959, a: 1}
     - _Ignore_Tex_Color: {r: 0.937255, g: 0.8588236, b: 0.46666664, a: 1}
-    - _Midtone: {r: 0.3679245, g: 0.18135902, b: 0.1509879, a: 1}
-    - _Shadow: {r: 0.21698111, g: 0.100362785, b: 0.06448024, a: 1}
+    - _Midtone: {r: 0.7924528, g: 0.5678958, b: 0.28034887, a: 1}
+    - _Shadow: {r: 0.5283019, g: 0.3164261, b: 0.20683517, a: 1}
     - _Shadow_Scale: {r: 3, g: 3, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Thresholds: {r: 0.23, g: 0.84, b: 0, a: 0}
+    - _Thresholds: {r: 0.16, g: 0.58, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

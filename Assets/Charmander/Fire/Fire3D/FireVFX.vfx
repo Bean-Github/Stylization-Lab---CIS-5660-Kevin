@@ -53,10 +53,10 @@ MonoBehaviour:
   - title: Sparks
     position:
       serializedVersion: 2
-      x: 2830.2827
-      y: -1420.8016
-      width: 475
-      height: 2319
+      x: 2816
+      y: -1420
+      width: 488
+      height: 2329
     contents:
     - model: {fileID: 8926484042661615210}
       id: 0
@@ -73,9 +73,9 @@ MonoBehaviour:
   stickyNoteInfos: []
   categories:
   - name: Smoke
-    collapsed: 0
+    collapsed: 1
   - name: Fire
-    collapsed: 0
+    collapsed: 1
   - name: Sparks
     collapsed: 1
   uiBounds:
@@ -221,38 +221,6 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Smoke Speed Min
-    path: Smoke Speed Min
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 0.49
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Smoke Speed Max
-    path: Smoke Speed Max
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 5.82
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
   - name: Smoke Lifetime Min
     path: Smoke Lifetime Min
     tooltip: 
@@ -281,6 +249,38 @@ MonoBehaviour:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       m_SerializableObject: 1.16
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Smoke Speed Min
+    path: Smoke Speed Min
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 0.49
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Smoke Speed Max
+    path: Smoke Speed Max
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 5.82
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -334,22 +334,6 @@ MonoBehaviour:
     descendantCount: 0
   - name: Fire Middle Color
     path: Fire Middle Color
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Vector4f
-    realType: Color
-    defaultValue:
-      m_Type:
-        m_SerializableType: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0,
-          Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"r":0.9018868207931519,"g":0.2053672969341278,"b":0.16846559941768647,"a":1.0}'
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Fire Top Color
-    path: Fire Top Color
     tooltip: 
     space: -1
     spaceable: 0
@@ -440,6 +424,22 @@ MonoBehaviour:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       m_SerializableObject: 0.78
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Fire Top Color
+    path: Fire Top Color
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Vector4f
+    realType: Color
+    defaultValue:
+      m_Type:
+        m_SerializableType: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      m_SerializableObject: '{"r":0.9018868207931519,"g":0.2053672969341278,"b":0.16846559941768647,"a":1.0}'
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -555,22 +555,6 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Sparks Rate
-    path: Sparks Rate
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 3
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
   - name: Sparks Lifetime Max
     path: Sparks Lifetime Max
     tooltip: 
@@ -631,6 +615,22 @@ MonoBehaviour:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       m_SerializableObject: 11.15
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Sparks Rate
+    path: Sparks Rate
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 3
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -6910,7 +6910,7 @@ MonoBehaviour:
   m_Parent: {fileID: 114350483966674976}
   m_Children:
   - {fileID: 8926484042661615212}
-  m_UIPosition: {x: 2855.2827, y: -1360.8016}
+  m_UIPosition: {x: 2855, y: -1361}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -7060,7 +7060,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615234}
   - {fileID: 8926484042661615255}
   - {fileID: 8926484042661615265}
-  m_UIPosition: {x: 2855.2827, y: -1072.8016}
+  m_UIPosition: {x: 2855, y: -1073}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -8879,7 +8879,7 @@ MonoBehaviour:
   m_Children:
   - {fileID: 8926484042661615271}
   - {fileID: 8926484042661615278}
-  m_UIPosition: {x: 2855.2827, y: -173.80164}
+  m_UIPosition: {x: 2841, y: -50}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -9237,7 +9237,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615288}
   - {fileID: 8926484042661615291}
   - {fileID: 8926484042661615294}
-  m_UIPosition: {x: 2855.2827, y: 227.19836}
+  m_UIPosition: {x: 2855, y: 227}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -9709,7 +9709,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: 3867, y: -21}
+  m_UIPosition: {x: 3742, y: -178}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -9804,7 +9804,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: 3663, y: -41}
+  m_UIPosition: {x: 3520, y: -206}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -10377,7 +10377,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615317}
   m_ExposedName: Fire Bottom Color
   m_Exposed: 1
-  m_Order: 3
+  m_Order: 2
   m_Category: Fire
   m_Min:
     m_Type:
@@ -10396,7 +10396,7 @@ MonoBehaviour:
     linkedSlots:
     - outputSlot: {fileID: 8926484042661615317}
       inputSlot: {fileID: 8926484042661615156}
-    position: {x: 3907, y: 127}
+    position: {x: 3436, y: 1}
     expandedSlots: []
     expanded: 1
     supecollapsed: 0
@@ -10594,7 +10594,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615323}
   m_ExposedName: Fire Middle Color
   m_Exposed: 1
-  m_Order: 5
+  m_Order: 3
   m_Category: Fire
   m_Min:
     m_Type:
@@ -10613,7 +10613,7 @@ MonoBehaviour:
     linkedSlots:
     - outputSlot: {fileID: 8926484042661615323}
       inputSlot: {fileID: 8926484042661615161}
-    position: {x: 3922, y: 182}
+    position: {x: 3416, y: 80}
     expandedSlots: []
     expanded: 1
     supecollapsed: 0
@@ -10811,7 +10811,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615335}
   m_ExposedName: Fire Speed
   m_Exposed: 1
-  m_Order: 9
+  m_Order: 4
   m_Category: Fire
   m_Min:
     m_Type:
@@ -11032,7 +11032,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615341}
   m_ExposedName: Fire Speed Variance
   m_Exposed: 1
-  m_Order: 11
+  m_Order: 5
   m_Category: Fire
   m_Min:
     m_Type:
@@ -11253,7 +11253,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615347}
   m_ExposedName: Spark Gradient
   m_Exposed: 1
-  m_Order: 12
+  m_Order: 6
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -11334,7 +11334,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615349}
   m_ExposedName: Smoke Size Over Life
   m_Exposed: 1
-  m_Order: 2
+  m_Order: 7
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -11415,7 +11415,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615351}
   m_ExposedName: Fire Size Over Life
   m_Exposed: 1
-  m_Order: 13
+  m_Order: 8
   m_Category: Fire
   m_Min:
     m_Type:
@@ -11496,7 +11496,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615353}
   m_ExposedName: Spark Size Over Life
   m_Exposed: 1
-  m_Order: 14
+  m_Order: 9
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -11577,7 +11577,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615355}
   m_ExposedName: Fire Lifetime Max
   m_Exposed: 1
-  m_Order: 15
+  m_Order: 10
   m_Category: Fire
   m_Min:
     m_Type:
@@ -11658,7 +11658,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615357}
   m_ExposedName: Fire Lifetime Min
   m_Exposed: 1
-  m_Order: 16
+  m_Order: 11
   m_Category: Fire
   m_Min:
     m_Type:
@@ -11739,7 +11739,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615359}
   m_ExposedName: Sparks Lifetime Max
   m_Exposed: 1
-  m_Order: 18
+  m_Order: 12
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -11820,7 +11820,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615361}
   m_ExposedName: Sparks Lifetime Min
   m_Exposed: 1
-  m_Order: 19
+  m_Order: 13
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -11901,7 +11901,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615363}
   m_ExposedName: Sparks Speed Min
   m_Exposed: 1
-  m_Order: 20
+  m_Order: 14
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -11982,7 +11982,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615365}
   m_ExposedName: Sparks Speed Max
   m_Exposed: 1
-  m_Order: 21
+  m_Order: 15
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -12063,7 +12063,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615367}
   m_ExposedName: Smoke Lifetime Min
   m_Exposed: 1
-  m_Order: 7
+  m_Order: 16
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -12144,7 +12144,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615369}
   m_ExposedName: Smoke Lifetime Max
   m_Exposed: 1
-  m_Order: 10
+  m_Order: 17
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -12490,7 +12490,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615413}
   m_ExposedName: Fire Top Color
   m_Exposed: 1
-  m_Order: 8
+  m_Order: 18
   m_Category: Fire
   m_Min:
     m_Type:
@@ -12509,7 +12509,7 @@ MonoBehaviour:
     linkedSlots:
     - outputSlot: {fileID: 8926484042661615413}
       inputSlot: {fileID: 8926484042661615405}
-    position: {x: 3955, y: 241}
+    position: {x: 3496, y: 145}
     expandedSlots: []
     expanded: 1
     supecollapsed: 0
@@ -12763,7 +12763,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615428}
   m_ExposedName: Base Color Over Lifetime
   m_Exposed: 1
-  m_Order: 22
+  m_Order: 19
   m_Category: 
   m_Min:
     m_Type:
@@ -14490,7 +14490,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615489}
   m_ExposedName: Sparks Rate
   m_Exposed: 1
-  m_Order: 17
+  m_Order: 20
   m_Category: Sparks
   m_Min:
     m_Type:
@@ -14571,7 +14571,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615491}
   m_ExposedName: Fire Rate
   m_Exposed: 1
-  m_Order: 23
+  m_Order: 21
   m_Category: Fire
   m_Min:
     m_Type:
@@ -14590,7 +14590,7 @@ MonoBehaviour:
     linkedSlots:
     - outputSlot: {fileID: 8926484042661615491}
       inputSlot: {fileID: 8926484042661615171}
-    position: {x: 4113, y: 292}
+    position: {x: 3664, y: 205}
     expandedSlots: []
     expanded: 1
     supecollapsed: 0
@@ -14652,7 +14652,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615493}
   m_ExposedName: Fire Framerate
   m_Exposed: 1
-  m_Order: 24
+  m_Order: 22
   m_Category: Fire
   m_Min:
     m_Type:
@@ -14733,7 +14733,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615495}
   m_ExposedName: Fire Decay
   m_Exposed: 1
-  m_Order: 25
+  m_Order: 23
   m_Category: Fire
   m_Min:
     m_Type:
@@ -14814,7 +14814,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615497}
   m_ExposedName: Fire Noise Scale
   m_Exposed: 1
-  m_Order: 26
+  m_Order: 24
   m_Category: Fire
   m_Min:
     m_Type:
@@ -14895,7 +14895,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615499}
   m_ExposedName: Smoke Speed Min
   m_Exposed: 1
-  m_Order: 4
+  m_Order: 25
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -14976,7 +14976,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615501}
   m_ExposedName: Smoke Speed Max
   m_Exposed: 1
-  m_Order: 6
+  m_Order: 26
   m_Category: Smoke
   m_Min:
     m_Type:
