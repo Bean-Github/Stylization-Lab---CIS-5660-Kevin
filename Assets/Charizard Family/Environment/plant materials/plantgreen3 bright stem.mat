@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: plantgreen3 bright stem
-  m_Shader: {fileID: -6465566751694194690, guid: 42d6657e8ab26c84fb58644589dce08f, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 90ac228339e55c340a3df2e8ad71ba58, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
@@ -119,6 +119,8 @@ Material:
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
+    - _DisplaceHeight: 0.26
+    - _DisplaceScale: 6.39
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
@@ -129,6 +131,7 @@ Material:
     - _MAIN_LIGHT: 1
     - _MAIN_LIGHT_CALCULATE_SHADOWS: 0
     - _Metallic: 0
+    - _MoveSpeed: 1
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
@@ -153,6 +156,7 @@ Material:
     - _Backlit_Threshold: {r: 0.34, g: 0.96, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DisplaceDir: {r: 1, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Highlight: {r: 0.5918229, g: 0.6981132, b: 0.4247953, a: 0}
     - _Ignore_Tex_Color: {r: 0.937255, g: 0.8588236, b: 0.46666664, a: 1}
