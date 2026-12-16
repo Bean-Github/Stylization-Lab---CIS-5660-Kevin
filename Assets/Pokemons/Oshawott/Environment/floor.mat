@@ -141,6 +141,8 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
+    - _Grain_Scale: 0
+    - _Grain_Strength: 0
     - _Hatching_Scale: 134.1
     - _Hatching_Strength: 0.34
     - _MAIN_LIGHT: 1
@@ -188,6 +190,7 @@ Material:
     - _Highlight: {r: 1, g: 1, b: 1, a: 0}
     - _Ignore_Tex_Color: {r: 0.937255, g: 0.8588236, b: 0.46666664, a: 1}
     - _Midtone: {r: 0.509434, g: 0.509434, b: 0.509434, a: 0}
+    - _Noise_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Shadow: {r: 0.08679239, g: 0.08679239, b: 0.08679239, a: 0}
     - _Shadow_Color: {r: 0.07169801, g: 0.0464549, b: 0.029626157, a: 0}
     - _Shadow_Edge_Color: {r: 0.16981131, g: 0.10254483, b: 0.048380204, a: 0}

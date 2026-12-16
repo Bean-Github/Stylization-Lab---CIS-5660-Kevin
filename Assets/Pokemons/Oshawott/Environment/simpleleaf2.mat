@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: simpleleaf2
-  m_Shader: {fileID: -6465566751694194690, guid: 9d1678eff822d5048a058ae04ca233c1, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 90ac228339e55c340a3df2e8ad71ba58, type: 3}
   m_Parent: {fileID: 2100000, guid: 4cb9aa1290751eb418b2ab2ea98853f2, type: 2}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
